@@ -25,7 +25,7 @@ markdown-it-py==4.3.0
 MarkupSafe==3.0.4
 mdurl==0.1.2
 multidict==6.9.1
-packaging==26.3
+packaging==26.4
 pluggy==1.7.0
 pydantic==2.12.5
 pydantic-settings==2.16.3
